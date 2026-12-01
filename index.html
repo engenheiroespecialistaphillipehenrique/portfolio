@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio profissional e projetos desenvolvidos.">
+    <title>Portfólio Profissional Phillipe Henrique (CREA 296967/MG)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO SUPERIOR -->
+    <header class="topbar">
+        <a class="logo" href="#inicio">Portfólio Phillipe Henrique (CREA 296967/MG)</a>
+
+        <nav class="top-menu" aria-label="Menu principal">
+            <a href="#inicio">Início</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <div class="layout">
+
+        <!-- LATERAL ESQUERDA -->
+        <aside class="sidebar sidebar-left">
+            <h2>NAVEGAÇÃO</h2>
+            <nav class="side-nav" aria-label="Navegação por categorias">
+                <a href="#inicio">Visão geral</a>
+                <a href="#projetos">Todos os projetos</a>
+                <a href="#engenharia">Engenharia</a>
+                <a href="#tecnologia">Tecnologia</a>
+                <a href="#seguranca">Segurança</a>
+                <a href="#pesquisa">Pesquisa</a>
+                <a href="#outros">Outros projetos</a>
+            </nav>
+        </aside>
+
+        <!-- CONTEÚDO CENTRAL -->
+        <main class="main-content" id="inicio">
+
+            <section class="welcome">
+                <span class="eyebrow">PORTFÓLIO PROFISSIONAL</span>
+                <h1>Projetos, experiências e realizações</h1>
+                <p>
+                    Espaço destinado à apresentação de projetos,
+                    estudos, experiências e trabalhos desenvolvidos.
+                    Edite este texto para apresentar sua trajetória.
+                </p>
+            </section>
+
+            <section id="projetos" class="projects-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">MEU ACERVO</span>
+                        <h2>Projetos e trabalhos</h2>
+                    </div>
+                    <span class="project-count">PROJETOS</span>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- PROJETO 1 -->
+                    <article class="project-card"
+                             data-project="projeto1"
+                             tabindex="0"
+                             role="button"
+                             aria-label="Abrir projeto 1">
+
+                        <div class="cover-image">
+                            <img src="imagens/projeto1/capa.jpg"
+                                 alt="Imagem de capa do projeto 1"
+                                 onerror="this.style.display='none'; this.parentElement.classList.add('no-image');">
+                            <span class="cover-placeholder">FOTOGRAFIA DO PROJETO</span>
+                            <span class="view-label">VER PROJETO +</span>
+                        </div>
+
+                        <div class="project-card-content">
+                            <span class="project-category">CATEGORIA DO PROJETO</span>
+                            <h3>Nome do projeto 1</h3>
+                            <p>Insira aqui uma breve apresentação do projeto e de sua finalidade.</p>
+                            <span class="card-link">Ver detalhes <span aria-hidden="true">→</span></span>
+                        </div>
+                    </article>
+
+                    <!-- PROJETO 2 -->
+                    <article class="project-card"
+                             data-project="projeto2"
+                             tabindex="0"
+                             role="button"
+                             aria-label="Abrir projeto 2">
+
+                        <div class="cover-image">
+                            <img src="imagens/projeto2/capa.jpg"
+                                 alt="Imagem de capa do projeto 2"
+                                 onerror="this.style.display='none'; this.parentElement.classList.add('no-image');">
+                            <span class="cover-placeholder">FOTOGRAFIA DO PROJETO</span>
+                            <span class="view-label">VER PROJETO +</span>
+                        </div>
+
+                        <div class="project-card-content">
+                            <span class="project-category">CATEGORIA DO PROJETO</span>
+                            <h3>Nome do projeto 2</h3>
+                            <p>Insira aqui uma breve apresentação do projeto e de sua finalidade.</p>
+                            <span class="card-link">Ver detalhes <span aria-hidden="true">→</span></span>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- ÁREAS OPCIONAIS PARA PERSONALIZAR DEPOIS -->
+            <section class="simple-section" id="sobre">
+                <span class="eyebrow">APRESENTAÇÃO</span>
+                <h2>Sobre mim</h2>
+                <p>Espaço reservado para sua apresentação profissional.</p>
+            </section>
+
+            <section class="simple-section" id="contato">
+                <span class="eyebrow">FALE COMIGO</span>
+                <h2>Contato</h2>
+                <p>Adicione aqui seu e-mail, LinkedIn ou outros canais profissionais.</p>
+            </section>
+
+        </main>
+
+        <!-- LATERAL DIREITA -->
+        <aside class="sidebar sidebar-right">
+            <h2>INFORMAÇÕES</h2>
+
+            <div class="side-box">
+                <strong>Portfólio</strong>
+                <p>Apresentação profissional e acervo de projetos.</p>
+            </div>
+
+            <div class="side-box">
+                <strong>Áreas de interesse</strong>
+                <p>Insira suas áreas de atuação e especialidades.</p>
+            </div>
+
+            <div class="side-box">
+                <strong>Contato</strong>
+                <p>Insira seu e-mail ou perfil profissional.</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- RODAPÉ INFERIOR -->
+    <footer class="footer">
+        <p>© <span id="current-year">2026</span> - Meu Portfólio Profissional</p>
+        <p>Todos os direitos reservados.</p>
+    </footer>
+
+
+    <!-- JANELA DE DETALHES DO PROJETO 1 -->
+    <div class="modal" id="projeto1" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true"
+             aria-labelledby="projeto1-titulo">
+
+            <button class="close-modal" type="button"
+                    aria-label="Fechar projeto">×</button>
+
+            <span class="eyebrow">DETALHES DO PROJETO</span>
+            <h2 id="projeto1-titulo">Nome do projeto 1</h2>
+
+            <p class="modal-description">
+                Escreva aqui a descrição completa do projeto, seus objetivos,
+                etapas de desenvolvimento, soluções adotadas e resultados obtidos.
+            </p>
+
+            <div class="project-details">
+                <div>
+                    <strong>Categoria</strong>
+                    <span>Inserir categoria</span>
+                </div>
+                <div>
+                    <strong>Ferramentas utilizadas</strong>
+                    <span>Inserir ferramentas</span>
+                </div>
+                <div>
+                    <strong>Ano</strong>
+                    <span>2026</span>
+                </div>
+            </div>
+
+            <div class="gallery-heading">
+                <h3>Galeria de imagens</h3>
+                <span>Clique em uma imagem para ampliar</span>
+            </div>
+
+            <div class="gallery">
+                <button class="gallery-item" type="button">
+                    <img src="imagens/projeto1/foto1.jpg" alt="Fotografia 1 do projeto 1"
+                         onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
+                    <span>Imagem 01</span>
+                </button>
+                <button class="gallery-item" type="button">
+                    <img src="imagens/projeto1/foto2.jpg" alt="Fotografia 2 do projeto 1"
+                         onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
+                    <span>Imagem 02</span>
+                </button>
+                <button class="gallery-item" type="button">
+                    <img src="imagens/projeto1/foto3.jpg" alt="Fotografia 3 do projeto 1"
+                         onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
+                    <span>Imagem 03</span>
+                </button>
+                <button class="gallery-item" type="button">
+                    <img src="imagens/projeto1/foto4.jpg" alt="Fotografia 4 do projeto 1"
+                         onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
+                    <span>Imagem 04</span>
+                </button>
+                <button class="gallery-item" type="button">
+                    <img src="imagens/projeto1/foto5.jpg" alt="Fotografia 5 do projeto 1"
+                         onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
+                    <span>Imagem 05</span>
+                </button>
+                <button class="gallery-item" type="button">
+                    <img src="imagens/projeto1/foto6.jpg" alt="Fotografia 6 do projeto 1"
+                         onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
+                    <span>Imagem 06</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JANELA DE DETALHES DO PROJETO 2 -->
+    <div class="modal" id="projeto2" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true"
+             aria-labelledby="projeto2-titulo">
+
+            <button class="close-modal" type="button"
+                    aria-label="Fechar projeto">×</button>
+
+            <span class="eyebrow">DETALHES DO PROJETO</span>
+            <h2 id="projeto2-titulo">Nome do projeto 2</h2>
+
+            <p class="modal-description">
+                Escreva aqui a descrição completa do segundo projeto, seus objetivos,
+                etapas de desenvolvimento, soluções adotadas e resultados obtidos.
+            </p>
+
+            <div class="project-details">
+                <div>
+                    <strong>Categoria</strong>
+                    <span>Inserir categoria</span>
+                </div>
+                <div>
+                    <strong>Ferramentas utilizadas</strong>
+                    <span>Inserir ferramentas</span>
+                </div>
+                <div>
+                    <strong>Ano</strong>
+                    <span>2026</span>
+                </div>
+            </div>
+
+            <div class="gallery-heading">
+                <h3>Galeria de imagens</h3>
+                <span>Clique em uma imagem para ampliar</span>
+            </div>
+
+            <div class="gallery">
+                <button class="gallery-item" type="button">
+                    <img src="imagens/projeto2/foto1.jpg" alt="Fotografia 1 do projeto 2"
+                         onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
+                    <span>Imagem 01</span>
+                </button>
+                <button class="gallery-item" type="button">
+                    <img src="imagens/projeto2/foto2.jpg" alt="Fotografia 2 do projeto 2"
+                         onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
+                    <span>Imagem 02</span>
+                </button>
+                <button class="gallery-item" type="button">
+                    <img src="imagens/projeto2/foto3.jpg" alt="Fotografia 3 do projeto 2"
+                         onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
+                    <span>Imagem 03</span>
+                </button>
+                <button class="gallery-item" type="button">
+                    <img src="imagens/projeto2/foto4.jpg" alt="Fotografia 4 do projeto 2"
+                         onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
+                    <span>Imagem 04</span>
+                </button>
+                <button class="gallery-item" type="button">
+                    <img src="imagens/projeto2/foto5.jpg" alt="Fotografia 5 do projeto 2"
+                         onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
+                    <span>Imagem 05</span>
+                </button>
+                <button class="gallery-item" type="button">
+                    <img src="imagens/projeto2/foto6.jpg" alt="Fotografia 6 do projeto 2"
+                         onerror="this.parentElement.classList.add('image-missing'); this.style.display='none';">
+                    <span>Imagem 06</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- AMPLIADOR DE FOTOGRAFIAS -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" type="button" aria-label="Fechar imagem">×</button>
+        <button class="lightbox-prev" type="button" aria-label="Imagem anterior">‹</button>
+        <img class="lightbox-image" src="" alt="Imagem ampliada">
+        <button class="lightbox-next" type="button" aria-label="Próxima imagem">›</button>
+        <div class="lightbox-counter"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

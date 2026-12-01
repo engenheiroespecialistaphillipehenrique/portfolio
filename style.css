@@ -1,0 +1,626 @@
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+:root {
+    --dark: #292929;
+    --dark-soft: #424242;
+    --light: #f3f3f3;
+    --page: #dedede;
+    --panel: #c9c9c9;
+    --border: #b8b8b8;
+    --text: #333333;
+    --muted: #707070;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--page);
+    color: var(--text);
+    line-height: 1.5;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+a {
+    color: inherit;
+}
+
+/* =========================================
+   CABEÇALHO SUPERIOR
+========================================= */
+.topbar {
+    min-height: 75px;
+    background: var(--dark);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 16px 35px;
+    border-bottom: 4px solid #777;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.top-menu {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.top-menu a {
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.top-menu a:hover,
+.top-menu a:focus-visible {
+    color: white;
+}
+
+/* =========================================
+   ESTRUTURA DE TRÊS COLUNAS
+========================================= */
+.layout {
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr) 220px;
+    align-items: start;
+    gap: 20px;
+    width: min(1600px, 100%);
+    min-height: calc(100vh - 150px);
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+.sidebar {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    padding: 22px;
+}
+
+.sidebar h2 {
+    margin-bottom: 18px;
+    color: #444;
+    font-size: 12px;
+    letter-spacing: 1.3px;
+}
+
+/* LATERAL ESQUERDA */
+.side-nav a {
+    display: block;
+    padding: 11px 8px;
+    border-bottom: 1px solid #adadad;
+    color: #444;
+    text-decoration: none;
+    font-size: 13px;
+    transition: background 0.2s ease;
+}
+
+.side-nav a:hover,
+.side-nav a:focus-visible {
+    background: #b3b3b3;
+}
+
+/* LATERAL DIREITA */
+.side-box {
+    margin-bottom: 12px;
+    padding: 14px;
+    background: #dedede;
+    border-left: 3px solid #555;
+}
+
+.side-box strong {
+    font-size: 13px;
+}
+
+.side-box p {
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* =========================================
+   CONTEÚDO CENTRAL
+========================================= */
+.main-content {
+    min-width: 0;
+}
+
+.welcome,
+.simple-section {
+    padding: 32px;
+    margin-bottom: 25px;
+    background: var(--light);
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.eyebrow {
+    display: block;
+    margin-bottom: 9px;
+    color: #777;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.welcome h1 {
+    margin-bottom: 12px;
+    font-size: clamp(23px, 3vw, 30px);
+    line-height: 1.2;
+}
+
+.welcome p,
+.simple-section p {
+    max-width: 760px;
+    color: #666;
+    font-size: 14px;
+}
+
+.simple-section h2 {
+    margin-bottom: 10px;
+    font-size: 21px;
+}
+
+/* TÍTULO DA ÁREA DE PROJETOS */
+.projects-section {
+    margin-bottom: 25px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+}
+
+.project-count {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* =========================================
+   CARTÕES DOS PROJETOS
+   DUAS COLUNAS NO COMPUTADOR
+========================================= */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.project-card {
+    min-width: 0;
+    overflow: hidden;
+    background: var(--light);
+    border: 1px solid #c4c4c4;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    outline: none;
+}
+
+.cover-image {
+    position: relative;
+    height: 210px;
+    overflow: hidden;
+    background: #c8c8c8;
+}
+
+.cover-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.project-card:hover .cover-image img {
+    transform: scale(1.04);
+}
+
+.cover-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 1px;
+    pointer-events: none;
+}
+
+.cover-image:not(.no-image) .cover-placeholder {
+    display: none;
+}
+
+.cover-image.no-image img {
+    display: none;
+}
+
+.view-label {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    padding: 8px 12px;
+    background: var(--dark);
+    color: white;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.project-card-content {
+    padding: 19px;
+}
+
+.project-category {
+    color: #777;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.project-card-content h3 {
+    margin: 7px 0;
+    font-size: 18px;
+}
+
+.project-card-content p {
+    color: #666;
+    font-size: 13px;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #444;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* =========================================
+   JANELA DE DETALHES DO PROJETO
+========================================= */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    overflow-y: auto;
+    padding: 25px 15px;
+    background: rgba(0, 0, 0, 0.82);
+}
+
+.modal.is-open {
+    display: block;
+}
+
+.modal-content {
+    position: relative;
+    width: min(950px, 100%);
+    margin: 25px auto;
+    padding: 35px;
+    background: #eeeeee;
+    border-radius: 5px;
+    animation: modal-in 0.2s ease;
+}
+
+@keyframes modal-in {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.close-modal {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    background: transparent;
+    color: #444;
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.modal-content h2 {
+    padding-right: 35px;
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+.modal-description {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.project-details {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 22px 0 28px;
+}
+
+.project-details div {
+    padding: 14px;
+    background: #dedede;
+    border-radius: 4px;
+}
+
+.project-details strong,
+.project-details span {
+    display: block;
+}
+
+.project-details strong {
+    margin-bottom: 6px;
+    font-size: 12px;
+}
+
+.project-details span {
+    color: #666;
+    font-size: 12px;
+}
+
+.gallery-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.gallery-heading h3 {
+    font-size: 18px;
+}
+
+.gallery-heading span {
+    color: #777;
+    font-size: 11px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.gallery-item {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    min-height: 150px;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 1px solid #bbb;
+    background: #d0d0d0;
+    color: #777;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.04);
+}
+
+.gallery-item span {
+    font-size: 11px;
+}
+
+.gallery-item:not(.image-missing) span {
+    display: none;
+}
+
+/* =========================================
+   AMPLIADOR DE FOTOGRAFIAS
+========================================= */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 1100;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 75px;
+    background: rgba(0, 0, 0, 0.95);
+}
+
+.lightbox.is-open {
+    display: flex;
+}
+
+.lightbox-image {
+    display: block;
+    max-width: 100%;
+    max-height: 80vh;
+    object-fit: contain;
+}
+
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+    position: absolute;
+    border: 0;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    font-size: 42px;
+}
+
+.lightbox-close {
+    top: 15px;
+    right: 25px;
+}
+
+.lightbox-prev {
+    left: 18px;
+}
+
+.lightbox-next {
+    right: 18px;
+}
+
+.lightbox-counter {
+    position: absolute;
+    bottom: 20px;
+    color: #ddd;
+    font-size: 12px;
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 22px 35px;
+    background: var(--dark);
+    color: #ccc;
+    font-size: 12px;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+@media (max-width: 1050px) {
+    .layout {
+        grid-template-columns: 180px minmax(0, 1fr);
+    }
+
+    .sidebar-right {
+        display: none;
+    }
+}
+
+@media (max-width: 720px) {
+    .topbar {
+        flex-direction: column;
+        align-items: center;
+        padding: 18px;
+    }
+
+    .top-menu {
+        justify-content: center;
+        gap: 14px 20px;
+    }
+
+    .layout {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        margin: 18px auto;
+        padding: 0 14px;
+    }
+
+    .sidebar-left {
+        display: none;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+    /* Em telas pequenas, os projetos ficam um abaixo do outro. */
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome,
+    .simple-section {
+        padding: 24px;
+    }
+
+    .project-details {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-heading {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .modal-content {
+        padding: 25px 18px;
+    }
+
+    .lightbox {
+        padding: 55px 45px;
+    }
+
+    .lightbox-prev {
+        left: 5px;
+    }
+
+    .lightbox-next {
+        right: 5px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 380px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
